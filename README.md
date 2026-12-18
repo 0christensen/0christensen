@@ -1,16 +1,35 @@
-## Hi there 👋
 
-<!--
-**0christensen/0christensen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Oliver Christensen
 
-Here are some ideas to get you started:
+Computer Programming Student | Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+I'm currently pursuing an AAS in Computer Programming,
+with plans to continue into a BAT in Applied Programming.
+
+My interests span both software and hardware, with a
+particular focus on databases, network infrastructure,
+custom PC builds, and system optimization.
+
+## Technical Interests
+
+- Software Development
+- Relational Database Systems
+- Computer Networking
+- Virtualization
+- Computer Hardware and Architecture
+- System Performance and Optimization
+
+## Technical Skills
+
+- SQL and MySQL
+- TCP/IP and IP Addressing
+- Virtual Machines
+- Computer Assembly and Troubleshooting
+
+## Currently Working On
+
+- Expanding my programming knowledge
+- Developing independent software projects
+- Building my technical portfolio
